@@ -114,6 +114,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 · giữ chân D60 ÷ D30, đợt 3 (sau chiến dịch quảng cáo lớn) hiện ≤ 0,65, dưới ngưỡng đỏ 0,83 → ĐỎ; D30 của đợt này chỉ còn 20% so với 37% ở đợt 1.
+- Luật chạy đầu tiên: Luật 1 ⏹, vì L1 đợt 3 ≤ 0,65 đã vượt ngưỡng 0,83 với khoảng 3.000 người/đợt; nếu đợt 4 cũng dưới 0,83 thì dừng toàn bộ quảng cáo 3 tuần để sửa tuần đầu của người mới.
+- Tôi sẽ KHÔNG: tăng tiền quảng cáo để bù số người rơi, dù số đăng ký và O1 (5,1%) vẫn đẹp, vì đổ khách vào thùng thủng chỉ đốt thêm 420.000đ cho mỗi khách mới.
